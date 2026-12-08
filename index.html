@@ -1,477 +1,128 @@
-<!DOCTYPE html>  <html lang="en">  
-<head>  
-  <meta charset="UTF-8" />  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
-  <title>Aesthetic Portfolio | SYED TAYYAB</title>    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />  
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">  
-  <link rel="stylesheet" href="style.css">  
-<link rel="stylesheet" href="style1.css">  
-  <style>  
-    /* Responsive navigation styles: desktop (horizontal) and mobile (hamburger + slide-in) */  
-    :root{  
-      --nav-height: 64px;  
-      --accent: #004bd6;  
-      --bg: #ffffff;  
-      --text: #111827;  
-      --nav-bg: rgba(255,255,255,0.85);  
-    }  
-    *{box-sizing:border-box}  
-    body{font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:var(--text); background:var(--bg);}  
-    nav{  
-      position:fixed;  
-      top:0;  
-      left:0;  
-      right:0;  
-      height:var(--nav-height);  
-      display:flex;  
-      align-items:center;  
-      justify-content:space-between;  
-      padding:0 24px;  
-      z-index:1500;  
-      background:var(--nav-bg);  
-      backdrop-filter: blur(6px);  
-      border-bottom:1px solid rgba(0,0,0,0.04);  
-    }  
-    .logo{font-weight:700; letter-spacing:1px}  
-    .logo span{color:var(--accent)}  
-    .nav-links{display:flex; gap:20px; align-items:center}  
-    .nav-links a{color:var(--text); text-decoration:none; padding:8px 12px; border-radius:6px; transition:background .15s, color .15s}  
-    .nav-links a:hover{background:rgba(0,75,214,0.08); color:var(--accent)}  .hamburger{display:none; width:36px; height:36px; align-items:center; justify-content:center; cursor:pointer}  
-.hamburger div{width:22px; height:2px; background:var(--text); margin:4px 0; transition:transform .25s, opacity .2s}  
-.hamburger.active div:nth-child(1){transform:translateY(6px) rotate(45deg)}  
-.hamburger.active div:nth-child(2){opacity:0}  
-.hamburger.active div:nth-child(3){transform:translateY(-6px) rotate(-45deg)}  
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d0b">
+  <meta name="description" content="Syed Tayyab — MR. NULL. Web developer, Shopify specialist and AI automation builder creating practical digital experiences.">
+  <meta name="author" content="Syed Tayyab">
+  <meta property="og:title" content="MR. NULL — Syed Tayyab">
+  <meta property="og:description" content="A developer operating at the intersection of web, automation and experimentation.">
+  <meta property="og:type" content="website">
+  <title>MR. NULL — Syed Tayyab | Linux Workstation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div><div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MR. NULL home"><span class="brand-mark">∅</span><span>MR<span class="accent">.</span>NULL</span></a>
+    <div class="system-status"><span class="status-dot"></span><span>ALL SYSTEMS NOMINAL</span><span class="status-divider">/</span><span id="local-clock">--:--:--</span></div>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="#about">/about</a><a href="#skills">/stack</a><a href="#projects">/projects</a><a href="#certificates">/certs</a><a href="#contact" class="nav-contact">/contact <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="prompt-symbol">➜</span> USER@NULLSYSTEM <span class="muted">~</span> <span class="accent">./portfolio</span></div>
+        <p class="hero-kicker">INDEPENDENT DEVELOPER <span class="slash">/</span> DIGITAL BUILDER</p>
+        <h1>Building things<br>that <span class="glitch" data-text="think different.">think different.</span></h1>
+        <p class="hero-description">I'm <strong>Syed Tayyab</strong> — a web developer and Shopify specialist exploring the edge of AI automation. I turn ideas into useful, thoughtful digital products.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects"><span>Explore projects</span><span class="button-arrow">↘</span></a><a class="button button-ghost" href="mailto:contact.syedtayyab@gmail.com"><span>Start a conversation</span><span>↗</span></a></div>
+        <div class="hero-meta"><span><i class="tiny-dot"></i> BASED IN LAHORE, PK</span><span>AVAILABLE FOR SELECT PROJECTS</span></div>
+      </div>
+      <div class="workstation" aria-label="Decorative Linux terminal workstation">
+        <div class="window-top"><div class="window-controls"><i></i><i></i><i></i></div><span class="window-title">null@workstation: ~/profile</span><span class="window-menu">⋮</span></div>
+        <div class="terminal-body">
+          <div class="terminal-line"><span class="term-green">tayyab@null</span><span class="term-dim">:</span><span class="term-blue">~</span><span class="term-dim">$</span> neofetch</div>
+          <div class="neofetch">
+            <pre class="linux-logo" aria-hidden="true">      .--.
+     |o_o |
+     |:_/ |
+    //   \\
+   (|     | )
+  /'\\_   _/\\
+  \\___)=(___/</pre>
+            <div class="system-info"><div class="info-name">MR. NULL <span class="term-dim">@</span> TAYYAB</div><div class="info-rule">--------------------------</div>
+              <p><b>OS</b><span>Null Linux x86_64</span></p><p><b>HOST</b><span>Creative Workstation</span></p><p><b>KERNEL</b><span>Curiosity 6.0.0</span></p><p><b>UPTIME</b><span>Always building</span></p><p><b>SHELL</b><span>zsh / imagination</span></p><p><b>FOCUS</b><span>Web + AI + Shopify</span></p>
+              <div class="color-blocks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="terminal-line terminal-bottom"><span class="term-green">tayyab@null</span><span class="term-dim">:</span><span class="term-blue">~</span><span class="term-dim">$</span> <span class="terminal-typing" id="terminal-typing">craft --future</span><span class="cursor"></span></div>
+        </div>
+        <div class="window-foot"><span><i class="tiny-dot"></i> session active</span><span>UTF-8 <span class="term-dim">│</span> 80×24</span></div>
+      </div>
+      <div class="hero-grid-label"><span>01</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-/* Mobile menu (hidden by default, slides in when .active) */  
-@media (max-width: 768px){  
-  .nav-links{position:fixed; top:var(--nav-height); right:-100%; height:calc(100% - var(--nav-height)); width:78%; max-width:320px; background:var(--bg); flex-direction:column; gap:12px; padding:20px; box-shadow:-12px 24px 40px rgba(11,15,30,0.08); transition:right .28s ease; border-left:1px solid rgba(0,0,0,0.04)}  
-  .nav-links a{padding:12px 8px; width:100%}  
-  .nav-links.active{right:0}  
-  .hamburger{display:flex}  
-}  
+    <section class="section shell" id="about">
+      <div class="section-heading"><span class="section-index">01 / WHOAMI</span><h2>Behind the <span class="accent">terminal.</span></h2></div>
+      <div class="about-layout"><div class="about-lead"><span class="quote-mark">“</span><p>Curiosity is the command.<br><span class="accent">Building is the response.</span></p></div>
+        <div class="about-copy"><p>I'm Syed Tayyab, a Lahore-based developer with <strong>3+ years of freelance and project-based development experience</strong>. My work spans responsive websites, Shopify storefronts, custom interfaces and personal software projects.</p><p>These days I'm deepening my skills in Python, n8n, LLM-powered applications and agentic workflows — learning by building, testing and improving real projects.</p>
+          <div class="about-facts"><div><span class="fact-value">03<span>+</span></span><span class="fact-label">YEARS BUILDING</span></div><div><span class="fact-value">03</span><span class="fact-label">FEATURED PROJECTS</span></div><div><span class="fact-value">∞</span><span class="fact-label">IDEAS IN PROGRESS</span></div></div>
+        </div>
+      </div>
+    </section>
 
-/* Desktop spacing so content doesn't hide under fixed nav */  
-main, section, body > section, .container{padding-top:calc(var(--nav-height) + 18px)}  
+    <section class="section shell" id="skills">
+      <div class="section-heading"><span class="section-index">02 / TECH STACK</span><h2>Tools of the <span class="accent">trade.</span></h2></div><p class="section-intro">The technologies I use, explore and keep sharpening.</p>
+      <div class="stack-grid">
+        <article class="stack-card"><div class="stack-card-head"><span>01</span><span class="stack-icon">⌘</span></div><h3>Web development</h3><p>Building responsive interfaces and practical web experiences.</p><div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js basics</span><span>Responsive UI</span></div></article>
+        <article class="stack-card"><div class="stack-card-head"><span>02</span><span class="stack-icon">◈</span></div><h3>AI & automation</h3><p>Using modern AI tools and exploring workflow automation.</p><div class="tag-list"><span>Python · Intermediate</span><span>n8n</span><span>Prompt engineering</span><span>LLM tools</span><span>API fundamentals</span></div></article>
+        <article class="stack-card"><div class="stack-card-head"><span>03</span><span class="stack-icon">▣</span></div><h3>Shopify & e-commerce</h3><p>Storefront customization, product pages and theme work.</p><div class="tag-list"><span>Shopify</span><span>Liquid</span><span>Theme customization</span><span>Product listing</span></div></article>
+        <article class="stack-card"><div class="stack-card-head"><span>04</span><span class="stack-icon">⌁</span></div><h3>Tools & workflow</h3><p>A practical toolkit for shipping, debugging and iterating.</p><div class="tag-list"><span>Git & GitHub</span><span>VS Code</span><span>Vercel</span><span>Cursor</span><span>GitHub Copilot</span><span>Chrome DevTools</span></div></article>
+      </div>
+      <div class="learning-strip"><span class="learning-pulse"></span><div><b>Currently exploring</b><span>Machine learning · RAG · Agentic AI · LLM application architecture</span></div><span class="learning-label">LEARNING MODE</span></div>
+    </section>
 
-/* Dark mode compatibility */  
-body.dark-mode{background:#0b1220; color:#e6eef8}  
-body.dark-mode nav{background:rgba(10,12,18,0.6); border-bottom-color:rgba(255,255,255,0.04)}  
-body.dark-mode .nav-links a{color:#e6eef8}  
-body.dark-mode .hamburger div{background:#e6eef8}  
+    <section class="section shell" id="projects">
+      <div class="section-heading"><span class="section-index">03 / SELECTED WORK</span><h2>Projects from the <span class="accent">lab.</span></h2></div><p class="section-intro">A few things I've been building, experimenting with and refining.</p>
+      <div class="project-list">
+        <article class="project-card"><div class="project-visual visual-zex"><div class="visual-top"><span>PROJECT_001</span><span>APP / CROSS-PLATFORM</span></div><div class="visual-word">ZEX<span>_</span></div><div class="visual-caption">ONE MEDIA SPACE. MULTIPLE PLATFORMS.</div><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div></div>
+          <div class="project-info"><div class="project-meta"><span>01 — CROSS-PLATFORM MEDIA</span><span class="project-state"><i></i> BUILT</span></div><h3>ZEX</h3><p>A cross-platform media application concept for Android, Windows and iOS, with a responsive WebView interface, custom UI and build automation.</p><div class="tag-list"><span>Kotlin</span><span>C#</span><span>Swift</span><span>WebView</span><span>GitHub Actions</span></div><div class="project-links"><a href="https://github.com/mrnullexe/zex" target="_blank" rel="noreferrer">Source code ↗</a><a href="https://zex-zeta.vercel.app/" target="_blank" rel="noreferrer">Live preview ↗</a></div></div>
+        </article>
+        <article class="project-card"><div class="project-visual visual-type"><div class="visual-top"><span>PROJECT_002</span><span>WEB APP / PRODUCTIVITY</span></div><div class="type-window"><div class="type-window-head"><i></i><i></i><i></i><span>typenova.app</span></div><div class="type-main">TYPE<span>NOVA</span><small>MAKE EVERY KEYSTROKE COUNT.</small><div class="type-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+          <div class="project-info"><div class="project-meta"><span>02 — LEARNING & PRODUCTIVITY</span><span class="project-state"><i></i> BUILT</span></div><h3>TypeNova</h3><p>A typing and productivity platform with typing tests, lessons, practice modes, vocabulary building, games and progress analytics.</p><div class="tag-list"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind</span><span>PostgreSQL</span><span>Tauri</span></div><div class="project-links"><a href="https://github.com/mrnullexe/TypeNova" target="_blank" rel="noreferrer">Source code ↗</a><a href="https://typenove.vercel.app/" target="_blank" rel="noreferrer">Live preview ↗</a></div></div>
+        </article>
+        <article class="project-card"><div class="project-visual visual-wallet"><div class="visual-top"><span>PROJECT_003</span><span>WEB3 / SECURITY</span></div><div class="wallet-mark">◈</div><div class="wallet-label">WALLET GUARD <b>AI</b></div><div class="wallet-lines"><i></i><i></i><i></i></div><div class="wallet-status"><span></span> SECURITY SCAN INTERFACE</div></div>
+          <div class="project-info"><div class="project-meta"><span>03 — CRYPTO SECURITY</span><span class="project-state"><i></i> BUILT</span></div><h3>Wallet Guard AI</h3><p>An AI-focused crypto security interface for inspecting EVM transactions, reviewing token approvals and highlighting potential wallet risks.</p><div class="tag-list"><span>TypeScript</span><span>React</span><span>Vite</span><span>Ethers.js</span><span>Web3</span></div><div class="project-links"><a href="https://github.com/mrnullexe/wallet-guard-ai" target="_blank" rel="noreferrer">Source code ↗</a><a href="https://wallet-guard-ai-seven.vercel.app/" target="_blank" rel="noreferrer">Live preview ↗</a></div></div>
+        </article>
+      </div>
+      <a class="all-projects" href="https://github.com/mrnullexe?tab=repositories" target="_blank" rel="noreferrer">Browse more on GitHub <span>↗</span></a>
+    </section>
 
-/* Small visual tweaks for the rest of the page to keep it tidy with the nav */  
-.profile-img{width:160px; height:160px; object-fit:cover; border-radius:50%; display:block}
+    <section class="section shell" id="certificates">
+      <div class="section-heading"><span class="section-index">04 / CREDENTIALS</span><h2>Proof of <span class="accent">progress.</span></h2></div><p class="section-intro">Course completions and certificates from my learning journey. Select a card to inspect its certificate.</p>
+      <div class="cert-grid">
+        <a class="cert-card" href="./claudecode101.png" target="_blank" rel="noreferrer"><span class="cert-number">CERT_01</span><span class="cert-symbol">⌘</span><b>Claude Code 101</b><span class="cert-provider">CLAUDE / ANTHROPIC LEARNING</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+        <a class="cert-card" href="./mongodb.png" target="_blank" rel="noreferrer"><span class="cert-number">CERT_02</span><span class="cert-symbol">◉</span><b>Building AI Agents with MongoDB</b><span class="cert-provider">MONGODB</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+        <a class="cert-card" href="./ibm%20certificate.jpg" target="_blank" rel="noreferrer"><span class="cert-number">CERT_03</span><span class="cert-symbol">▤</span><b>Python 101 for Data Science</b><span class="cert-provider">IBM</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+        <a class="cert-card" href="./IMG-20251130-WA0011.jpg" target="_blank" rel="noreferrer"><span class="cert-number">CERT_04</span><span class="cert-symbol">☁</span><b>AWS Solutions Architecture</b><span class="cert-provider">AWS / COMPLETION</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+        <a class="cert-card" href="./IMG-20251130-WA0012.jpg" target="_blank" rel="noreferrer"><span class="cert-number">CERT_05</span><span class="cert-symbol">▥</span><b>Citi Personal Banking</b><span class="cert-provider">CITI / COMPLETION</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+        <a class="cert-card" href="./Screenshot_2025-11-29-06-49-24-948_com.android.chrome-edit.jpg" target="_blank" rel="noreferrer"><span class="cert-number">CERT_06</span><span class="cert-symbol">⌗</span><b>Data Analysis with Python</b><span class="cert-provider">FREECODECAMP</span><span class="cert-view">VIEW CERTIFICATE ↗</span></a>
+      </div>
+    </section>
 
-  </style>  
-</head>  <body>  
-    <!-- NAVBAR -->    <nav>  
-    <div class="logo">SYED <span>TAY</span>YAB</div>  
-    <div class="nav-links" id="navLinks">  
-      <a href="#home">Home</a>  
-      <a href="#about">About</a>  
-      <a href="#projects">Projects</a>      <a href="#certificate">certificate</a>
-      <a href="#contact">Contact</a>  
-        
-    </div>  
-    <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" role="button">  
-      <div></div><div></div><div></div>  
-    </div>  
-  </nav>  <button id="themeToggle" class="cv-btn" style="position:fixed;bottom:25px;right:25px;z-index:2000;">  
-    🌙 Dark Mode  
-</button>  
+    <section class="section shell" id="experience">
+      <div class="section-heading"><span class="section-index">05 / EXPERIENCE</span><h2>Built through <span class="accent">practice.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">MAY 2022 — PRESENT</span><div class="timeline-marker"></div><div class="timeline-content"><h3>Freelance Web Developer & Shopify Specialist</h3><span class="timeline-type">INDEPENDENT / PROJECT-BASED</span><p>Developing responsive websites and Shopify storefront experiences through freelance and personal projects. Focus areas include theme customization, Liquid, product pages, storefront presentation and front-end implementation.</p><div class="tag-list"><span>Shopify</span><span>Liquid</span><span>HTML/CSS/JS</span><span>Front-end</span></div></div></div>
+        <div class="timeline-item"><span class="timeline-date">CURRENT FOCUS</span><div class="timeline-marker"></div><div class="timeline-content"><h3>AI Automation & Agentic Systems</h3><span class="timeline-type">CONTINUOUS LEARNING / PERSONAL BUILDS</span><p>Expanding practical knowledge of Python, n8n, LLM applications, AI agents and workflow automation through experimentation and self-directed projects.</p><div class="tag-list"><span>Python</span><span>n8n</span><span>LLMs</span><span>AI tools</span></div></div></div>
+      </div>
+    </section>
 
+    <section class="section shell terminal-section" id="contact">
+      <div class="section-heading"><span class="section-index">06 / ESTABLISH CONNECTION</span><h2>Let's build the <span class="accent">next thing.</span></h2></div>
+      <div class="contact-layout"><div class="contact-copy"><p>Have an idea, a project or a problem worth solving? Send a signal. I'm open to meaningful collaborations and opportunities.</p><a class="email-link" href="mailto:contact.syedtayyab@gmail.com">contact.syedtayyab@gmail.com <span>↗</span></a><div class="social-links"><a href="https://github.com/mrnullexe" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.instagram.com/trendvaultus1" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://wa.link/2kcu9o" target="_blank" rel="noreferrer">WHATSAPP ↗</a></div></div>
+        <form class="contact-terminal" id="contact-form"><div class="contact-terminal-head"><span>NEW_MESSAGE.sh</span><span>SECURE CHANNEL</span></div><label for="sender-name">NAME</label><input id="sender-name" name="name" placeholder="Your name" required maxlength="80"><label for="sender-email">EMAIL</label><input id="sender-email" name="email" type="email" placeholder="you@example.com" required maxlength="120"><label for="sender-message">MESSAGE</label><textarea id="sender-message" name="message" rows="4" placeholder="Tell me what you're building..." required maxlength="2000"></textarea><button class="button button-primary send-button" type="submit">TRANSMIT MESSAGE <span>↗</span></button><p class="form-note" id="form-note">This opens your email app with the message prepared. No data is stored on this site.</p></form>
+      </div>
+    </section>
 
-<!-- HERO -->
-
-  <section id="home" class="fade-in">  
-    <div class="text-content">  
-      <h1><span class="typing"></span></h1>  
-      <p>I'm a web developer who loves creating clean and modern websites.<br>Scroll down to learn more about me!</p>  
-      <a href="cv1.pdf" download>  
-        <button class="cv-btn">Download CV</button>  
-      </a>  
-    </div>  
-    <div class="profile-container">  </div>  
-<div class="profile-container">  
-
-</div>  
-<div class="fade-in"></div>  
-    <img src="icon.jpg" alt="Profile" class="profile-img" />
-
- 
-</div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="fade-in">
-    <h2>About Me</h2>
-    <div class="about-content">
-        <p>
-            I'm <span class="highlight">Syed Tayyab</span>, a Full Stack Developer and Shopify Specialist with
-            <span class="highlight">3+ years of experience</span> building modern web applications,
-            responsive websites, and e-commerce solutions.
-        </p>
-        <br>
-        <p>
-            I work with <span class="highlight">HTML5, CSS3, JavaScript, ReactJS, Node.js, and Shopify</span>
-            to create clean, functional, and user-friendly digital experiences.
-        </p>
-        <br>
-        <p>
-            I'm passionate about <span class="highlight">coding, problem-solving, and exploring new technologies</span>.
-            Always ready to learn, build, and take on new challenges.
-        </p>
-    </div>
-</section>
-
-</section>    <!-- SKILLS SECTION -->    <section class="fade-in">  
-    <h2>Skills</h2>    <!-- Programming Languages -->  <!-- Advanced Technical Skills -->
-<div class="skills-category">
-  <h3>⚙️ Advanced Technical Skills</h3>
-  <div class="skills-grid">
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS">
-      <span>ReactJS</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
-      <span>Node.js</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js">
-      <span>Express.js</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
-      <span>MongoDB</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS">
-      <span>Tailwind CSS</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
-      <span>Git</span>
-    </div>
-  </div>
-</div>
-
-<!-- Digital Marketing Skills (Images added) -->
-<div class="skills-category">
-  <h3>📈 Digital Marketing Skills</h3>
-  <div class="skills-grid">
-    <div class="skill bright-bg">
-      <img src="https://cdn-icons-png.flaticon.com/512/149/149852.png" alt="SEO">
-      <span>SEO</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Email Marketing">
-      <span>Email Marketing</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn-icons-png.flaticon.com/512/733/733635.png" alt="Social Media Marketing">
-      <span>Social Media Marketing</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Analytics">
-      <span>Analytics</span>
-    </div>
-    <div class="skill bright-bg">
-      <img src="https://cdn-icons-png.flaticon.com/512/888/888847.png" alt="Shopify Liquid">
-      <span>Shopify Liquid</span>
-    </div>
-  </div>
-</div>
-    
-    <div class="skills-category">  
-  <h3>💻 Programming & Development</h3>  
-  <div class="skills-grid">  
-    <div class="skill bright-bg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"><span>HTML5</span></div>  
-    <div class="skill bright-bg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"><span>CSS3</span></div>  
-    <div class="skill bright-bg"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"><span>JavaScript</span></div>  
-    <div class="skill bright-bg"><img src="shopify.png"  
-    alt="Shopify"><span>Shopify</span></div>  
-  </div>  
-</div>  
-
-<!-- Professional Skills -->  
-
-<div class="skills-category">  
-  <h3>🚀 Professional Skills</h3>  
-  <div class="skills-grid">  
-    <div class="skill bright-bg"><i class="fas fa-store"></i><span>E-commerce</span></div>  
-    <div class="skill bright-bg"><i class="fas fa-chart-line"></i><span>Stock Trading</span></div>  
-    <div class="skill bright-bg"><i class="fas fa-comments"></i><span>Communication</span></div>  
-    <div class="skill bright-bg"><i class="fas fa-lightbulb"></i><span>Problem Solving</span></div>  
-    <div class="skill bright-bg"><i class="fas fa-rocket"></i><span>Quick Learning</span></div>  
-    <div class="skill bright-bg"><i class="fas fa-mobile-alt"></i><span>Responsive Design</span></div>  
-  </div>  
-</div>
-
-  
-<!-- CERTIFICATES -->
-<section  id="certificates" class="fade-in">
-
-  <h2>Certificates</h2>
-  <p>My verified achievements and completed courses.</p>
-
- <div class="certificate-container">
-
-     <div class="certificate-card">
-      <img src="claudecode101.png" alt="Certificate 3">
-      <h3>Claude Code 101</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-    </div>
-
-            <div class="certificate-card">
-      <img src="mongodb.png" alt="Certificate 3">
-      <h3>Building AI Agents with MongoDB</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-    </div>
-
-     <div class="certificate-card">
-      <img src="ibm certificate.jpg" alt="Certificate 3">
-      <h3>Python 101 for Data Science Certification</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-     </div>
-
-    <div class="certificate-card">
-      <img src="IMG-20251130-WA0011.jpg" alt="Certificate 1">
-      <h3>AWS Solutions Architecture Completion Certificate</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="certificate-card">
-      <img src="IMG-20251130-WA0012.jpg" alt="Certificate 2">
-      <h3>Citi Personal Banking Completion Certificate</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="certificate-card">
-      <img src="Screenshot_2025-11-29-06-49-24-948_com.android.chrome-edit.jpg" alt="Certificate 3">
-      <h3>Data Analysis with Python freecodecamp Certification</h3>
-      <a href="#" class="view-btn" target="_blank">View Certificate</a>
-    </div>
-    
-  </div>
-</section>
-
-  </section>  <!-- PROJECTS -->
-
-   <section class="project" id="project">  
-        <p></p>  
-        <h1>Featured Work</h1>  
-        <hr>  
-        <div class="info-pro">  
-            <p>A showcase of my recent projects demonstrating expertise in full-stack </p>  
-            <p>development, modern frameworks, and creative problem-solving.</p>  
-        </div>  
-        <div class="projects-container">  <div class="project-card">  
-  <img src="project/zex-box.vercel.png" alt="E-Commerce Website">  
-  <h3>ZEX – Cross-Platform Media Application</h3>  
-  <p>Cross-platform media application for Android, Windows, and iOS with a responsive WebView interface, custom glass UI, media playback controls, and GitHub Actions build automation.</p>  
-  <div class="skills">  
-    <a href="#">Kotlin</a>  
-    <a href="#">C#</a>  
-    <a href="#">Swift</a>
-    <a href="#">Android SDK</a>  
-    <a href="#">.NET</a>  
-    <a href="#">SwiftUI</a> 
-    <a href="#">WebView</a>  
-    <a href="#">GitHub Actions</a>
-  </div>  
-  <div class="btns">  
-    <a href="https://github.com/mrnullexe/zex" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="https://zex-zeta.vercel.app/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>  
-
-<div class="project-card">  
-  <img src="project/typenove.vercel.png" alt="Portfolio Website">  
-  <h3>TypeNova – Typing & Productivity Platform</h3>  
-  <p>Modern typing-learning and productivity platform featuring typing tests, interactive lessons, smart practice, vocabulary building, gaming modules, performance analytics, and progress tracking.</p>  
-  <div class="skills">  
-    <a href="#">TypeScript</a>  
-    <a href="#">JavaScript</a>  
-    <a href="#">React</a>  
-    <a href="#">Next.js</a>  
-    <a href="#">Tailwind CSS</a>  
-    <a href="#">PostgreSQL</a> 
-    <a href="#">Prisma</a>  
-    <a href="#">Tauri</a> 
-  </div>  
-  <div class="btns">  
-    <a href="https://github.com/mrnullexe/TypeNova" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="https://typenove.vercel.app/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>  
-
-<div class="project-card">  
-  <img src="project/wallet-guard-ai-seven.png" alt="Weather App">  
-  <h3>Wallet Guard AI – Crypto Security Tool</h3>  
-  <p>AI-focused crypto security interface for inspecting EVM transactions, detecting suspicious token approvals, decoding transaction data, and identifying potential wallet security risks.</p>  
-  <div class="skills">  
-    <a href="#">TypeScript</a>  
-    <a href="#">React</a>  
-    <a href="#">JavaScript</a>  
-    <a href="#">Vite</a>  
-    <a href="#">Ethers.js</a>  
-    <a href="#">HTML</a>  
-    <a href="#">CSS</a>  
-    
-  </div>  
-  <div class="btns">  
-    <a href="https://github.com/mrnullexe/wallet-guard-ai" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="https://wallet-guard-ai-seven.vercel.app/" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>  
-
-<div class="project-card">  
-  <img src="WordPress dashboard design concept.jpg" alt="Blog Website">  
-  <h3>Blog Website</h3>  
-  <p>Clean and simple blogging platform with markdown support.</p>  
-  <div class="skills">  
-    <a href="#">HTML</a>  
-    <a href="#">Tailwind</a>  
-    <a href="#">JavaScript</a>  
-  </div>  
-  <div class="btns">  
-    <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>  
-
-<div class="project-card">  
-  <img src="Game Dashboard Design.jpg" alt="Game Landing Page">  
-  <h3>Game Landing Page</h3>  
-  <p>Landing page for a game with animations and parallax effects.</p>  
-  <div class="skills">  
-    <a href="#">HTML</a>  
-    <a href="#">CSS</a>  
-    <a href="#">GSAP</a>  
-  </div>  
-  <div class="btns">  
-    <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>  
-
-<div class="project-card">  
-  <img src="Task manager app.jpg" alt="Task Manager">  
-  <h3>Task Manager</h3>  
-  <p>Task tracking web app with CRUD features and clean UI.</p>  
-  <div class="skills">  
-    <a href="#">HTML</a>  
-    <a href="#">CSS</a>  
-    <a href="#">JS</a>  
-  </div>  
-  <div class="btns">  
-    <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>  
-    <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>  
-  </div>  
-</div>
-
-  </div>  
-  
-   </section>  <!-- CONTACT -->
-
-  <section id="contact" class="fade-in">  
-    <h2>Contact</h2>  
-    <p>Let’s collaborate or discuss a project! Fill out the form below 👇</p>  
-<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">  <!-- NEW Web3Forms API Key -->  
-<input type="hidden" name="access_key" value="8e0072ec-d730-4cae-acd4-27b86bbf8fa2">  
-
-<input type="text" name="name" placeholder="Your Name" required />  
-<input type="email" name="email" placeholder="Your Email" required />  
-<textarea name="message" rows="5" placeholder="Your Message" required></textarea>  
-
-<button type="submit">Send Message</button>
-
-</form>   <div class="socials">  
-      <a href="https://wa.link/2kcu9o" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>  
-      <a href="https://www.linkedin.com/in/syedtayyabdev?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>  
-      <a href="https://www.instagram.com/trendvaultus1" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>  
-      <a href="mailto:contact.syedtayyab@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>  
-  </section>    <footer>© 2024 SYED TAYYAB. All rights reserved.</footer>  <!-- Typing Animation -->
-
-  <script>  
-    const textArray = ["Hello, I'm TAYYAB", "I'm a Web Developer", "I build modern websites"];  
-    const typingElement = document.querySelector(".typing");  
-    let textIndex = 0, charIndex = 0;  
-  
-    function typeText() {  
-      if (charIndex < textArray[textIndex].length) {  
-        typingElement.textContent += textArray[textIndex].charAt(charIndex);  
-        charIndex++;  
-        setTimeout(typeText, 100);  
-      } else setTimeout(eraseText, 1500);  
-    }  
-  
-    function eraseText() {  
-      if (charIndex > 0) {  
-        typingElement.textContent = textArray[textIndex].substring(0, charIndex - 1);  
-        charIndex--;  
-        setTimeout(eraseText, 60);  
-      } else {  
-        textIndex = (textIndex + 1) % textArray.length;  
-        setTimeout(typeText, 100);  
-      }  
-    }  
-  
-    document.addEventListener("DOMContentLoaded", () => setTimeout(typeText, 500));  
-  </script>  <!-- Scroll Fade-in -->
-
-  <script>  
-    const sections = document.querySelectorAll("section");  
-    const observer = new IntersectionObserver(entries => {  
-      entries.forEach(entry => {  
-        if (entry.isIntersecting) entry.target.classList.add("visible");  
-      });  
-    }, { threshold: 0.15 });  
-    sections.forEach(sec => observer.observe(sec));  
-  </script>  <!-- Hamburger & Responsive Nav JS -->
-
-  <script>  
-    const hamburger = document.getElementById('hamburger');  
-    const navLinks = document.getElementById('navLinks');  
-    const navAnchors = navLinks.querySelectorAll('a');  
-  
-    function toggleNav(){  
-      const isActive = hamburger.classList.toggle('active');  
-      navLinks.classList.toggle('active');  
-      hamburger.setAttribute('aria-expanded', isActive);  
-    }  
-  
-    hamburger.addEventListener('click', toggleNav);  
-  
-    // Close mobile menu when a link is clicked  
-    navAnchors.forEach(a => a.addEventListener('click', () => {  
-      if (window.innerWidth <= 768 && navLinks.classList.contains('active')) toggleNav();  
-    }));  
-  
-    // Ensure menu resets when resizing to desktop  
-    window.addEventListener('resize', () => {  
-      if (window.innerWidth > 768) {  
-        hamburger.classList.remove('active');  
-        navLinks.classList.remove('active');  
-        hamburger.setAttribute('aria-expanded', 'false');  
-      }  
-    });  
-  </script>    <script>  
-      const themeToggle = document.getElementById("themeToggle");  
-      const body = document.body;  
-  
-      // Load saved theme  
-      if (localStorage.getItem("theme") === "dark") {  
-          body.classList.add("dark-mode");  
-          themeToggle.textContent = "☀️ Light Mode";  
-      }  
-  
-      themeToggle.addEventListener("click", () => {  
-          body.classList.toggle("dark-mode");  
-          const darkModeEnabled = body.classList.contains("dark-mode");  
-          themeToggle.textContent = darkModeEnabled ? "☀️ Light Mode" : "🌙 Dark Mode";  
-          localStorage.setItem("theme", darkModeEnabled ? "dark" : "light");  
-      });  
-  </script>  </body>  
+    <section class="shell live-terminal-section" aria-label="Interactive terminal"><div class="live-terminal"><div class="live-terminal-head"><span><i></i><i></i><i></i> INTERACTIVE TERMINAL</span><span>TRY A COMMAND</span></div><div class="live-output" id="terminal-output"><p>Welcome to nullshell. Type <b>help</b> to see available commands.</p></div><form class="command-form" id="command-form"><label for="command-input"><span>visitor@null</span>:<b>~</b>$</label><input id="command-input" autocomplete="off" spellcheck="false" placeholder="type help and press enter" aria-label="Terminal command"><button type="submit" aria-label="Run command">↵</button></form></div></section>
+  </main>
+  <footer class="footer shell"><a class="brand footer-brand" href="#home"><span class="brand-mark">∅</span><span>MR<span class="accent">.</span>NULL</span></a><span>DESIGNED & BUILT BY SYED TAYYAB</span><span>© <span id="year"></span> — NO SYSTEM IS FINAL.</span></footer>
+  <script src="./script.js" defer></script>
+</body>
 </html>
